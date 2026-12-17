@@ -15,3 +15,28 @@ p:nth-child(2) {
 p:last-child{
 	color:red;
 }
+
+li{
+	width:50%;
+	padding:10px;
+}
+
+li:nth-child(odd){
+	background-color:white;
+}
+
+li:nth-child(even){
+	background-color:gray;
+}
+
+li:nth-child(3){
+	background-color:pink;
+}
+
+li:first-child{
+	font-size:22px;
+}
+
+li:last-child{
+	font-size:22px;
+}
